@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+I'm **NGASSAM NANA**, a Computer Science student passionate about building robust, scalable, and secure software solutions.
+
+I'm enthusiastic about **Frontend Development**, **Backend Development**, **Data Analysis**, and **Artificial Intelligence**. I enjoy learning new technologies, contributing to open-source projects, and turning ideas into impactful applications.
+
+🚀 I'm currently working on **SMARTDEZ EDUCATION**, a platform designed to simplify the management of home tutoring programs by connecting promoters, tutors, and parents.
 <!--
 **ngassamnana/ngassamnana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
