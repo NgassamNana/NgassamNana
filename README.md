@@ -1,21 +1,31 @@
-## Hi there 👋
+# 👋 Salut, moi c'est NGASSAM NANA
 
-I'm **NGASSAM NANA**, a Computer Science student passionate about building robust, scalable, and secure software solutions.
+Étudiant en **informatique & intelligence artificielle** à Douala, Cameroun 🇨🇲.
+Je construis des **agents IA** et des outils pratiques qui résolvent de vrais problèmes, du prototype au déploiement.
 
-I'm enthusiastic about **Frontend Development**, **Backend Development**, **Data Analysis**, and **Artificial Intelligence**. I enjoy learning new technologies, contributing to open-source projects, and turning ideas into impactful applications.
+## 🔨 Ce que je fais
 
-🚀 I'm currently working on **SMARTDEZ EDUCATION**, a platform designed to simplify the management of home tutoring programs by connecting promoters, tutors, and parents.
-<!--
-**ngassamnana/ngassamnana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🤖 **Agents IA & MCP** — agents Python connectés à des bases de données et API externes
+- 🌐 **Applications web** — projets full-stack déployés (Vercel, etc.)
+- 🧵 **IA appliquée** — vision et automatisation pour des usages concrets
 
-Here are some ideas to get you started:
+## 🚀 Projets à voir en premier
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Projet | Description |
+|---|---|
+| **[PatternSewAI](https://github.com/NgassamNana/PatternSewAI)** | IA appliquée au monde de la couture : génération et traitement de patrons |
+| **[entre-nous](https://github.com/NgassamNana/entre-nous)** | Application web en ligne — [entre-nous-wheat.vercel.app](https://entre-nous-wheat.vercel.app) |
+| **[weather-agent](https://github.com/NgassamNana/weather-agent)** | Agent IA qui interroge la météo en temps réel via API |
+| **[mcp-database-agent](https://github.com/NgassamNana/mcp-database-agent)** | Agent MCP pour interroger des bases de données en langage naturel |
+
+## 🛠️ Stack
+
+Python · Agents IA / MCP · JavaScript · Git & GitHub · Vercel · API REST
+
+## 📫 Me contacter
+
+GitHub : [@NgassamNana](https://github.com/NgassamNana) · Communauté : [@gd3v-cameroon](https://github.com/gd3v-cameroon)
+
+---
+
+*"Apprendre en construisant, construire pour résoudre."*
